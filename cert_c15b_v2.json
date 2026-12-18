@@ -1,0 +1,34 @@
+{
+  "constant": "C_15b",
+  "bound_type": "lower",
+  "claimed_rational": {
+    "numerator": 46655841853801461182,
+    "denominator": 100000000000000000000
+  },
+  "claimed_decimal": "0.46655841853801461182",
+  "enclosure_26d": [
+    "0.46655841853801461182472915",
+    "0.46655841853801461182472931"
+  ],
+  "construction": {
+    "type": "heterogeneous_periodic_completion_cycle",
+    "y1_script": [-2, 2, 2],
+    "y1_b": 8,
+    "y2_script": [-2, 2, 2, -3, 2, -2],
+    "y2_b": 96,
+    "cycle_b_add": 104,
+    "burnin_steps": 90,
+    "explicit_finite_N0": 730645586860866288,
+    "invariant_box": {
+      "scale": "10^30",
+      "rho_center": "561336567813021390087361417563",
+      "rho_halfwidth": "1000000",
+      "delta_center": "347461702411489074545635869319",
+      "delta_halfwidth": "10000000"
+    }
+  },
+  "baselines_beaten": {
+    "Tir2026_15b": "0.46652562338233128449",
+    "NW2026_15b_PR1063": "0.4665300684146785"
+  }
+}
